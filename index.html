@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syed Ahmed Nawaz, 2026 graduate and fresher</title>
+<meta name="description" content="Portfolio of Syed Ahmed Nawaz, 2026 B.Tech AI and Data Science graduate with internship experience.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <a class="brand" href="#top">Syed Ahmed Nawaz</a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+    <a href="#projects">Projects</a><a href="#terminal">Terminal</a><a href="#contact">Contact</a>
+    <button id="cmdBtn">Search (Ctrl K)</button>
+  </nav>
+</header>
+<main id="top">
+<section class="hero">
+  <div>
+    <h1>I write code, then try hard to break it.</h1>
+    <p>I’m a 2026 B.Tech graduate in AI &amp; Data Science and a fresher with internship experience at Adept AI Solution Ltd. I’m looking for my first full-time software role.</p>
+    <a class="btn" href="#projects">See my projects</a>
+    <a class="btn alt" href="assets/Syed_Ahmed_Nawaz_Resume.docx" download>Download resume</a>
+  </div>
+  <div class="runner">
+    <div class="bar"><strong>profile.test</strong><button id="run">Run tests</button></div>
+    <ul id="tests" aria-live="polite"></ul>
+    <p id="result">Press “Run tests” to check my background.</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I’m Syed Ahmed Nawaz, a recent graduate (2026 passout) in B.Tech Artificial Intelligence &amp; Data Science. As a fresher, I gained practical experience as a Software Engineer Intern at Adept AI Solution Ltd, and studied the software development lifecycle (SDLC).</p>
+  <p>I code, unit test, debug and refactor test code in Java, Python and JavaScript, and I apply secure coding and user privacy principles along the way.</p>
+  <p>I work with Agile practices, from requirements analysis and design through coding, unit testing and acceptance testing. In a team I communicate status and issues early, share what I learn and care about a simple user experience.</p>
+  <h2 class="sub">Education</h2>
+  <ol class="timeline">
+    <li class="tile"><span class="tag">2022–2026</span><h3>B.Tech, AI &amp; Data Science</h3><p>Viswam Engineering College, Madanapalli</p></li>
+    <li class="tile"><span class="tag">2020–2022</span><h3>Intermediate (12th, MPC)</h3><p>Bharathi Junior College, Madanapalle</p></li>
+    <li class="tile"><span class="tag">2019–2020</span><h3>Schooling (10th, SSC)</h3><p>Indian Public School, Madanapalle</p></li>
+  </ol>
+  <h2 class="sub">Certifications</h2>
+  <div class="bento four">
+    <div class="tile"><span class="icon">☁️</span><h3>IBM Cloud Fundamentals</h3></div>
+    <div class="tile"><span class="icon">🛠️</span><h3>NPTEL Software Engineering</h3></div>
+    <div class="tile"><span class="icon">🌐</span><h3>MERN Stack</h3><p>AlgoPrep</p></div>
+    <div class="tile"><span class="icon">🧪</span><h3>Java Automation Testing</h3><p>QSpiders</p></div>
+  </div>
+  <h2 class="sub">Leadership</h2>
+  <div class="tile lead"><span class="icon">🏆</span><div><h3>President, AI &amp; DS Student Association</h3><p>Led hackathons and workshops.</p><span class="chip">Hackathons</span><span class="chip">Workshops</span></div></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <input id="skillSearch" type="search" placeholder="Filter skills, e.g. Java or testing" aria-label="Filter skills">
+  <div id="skillList" class="cols"></div>
+  <p id="noSkill" hidden>No matching skill. Try a shorter word.</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <h3>Software Engineer Intern, Adept AI Solution Ltd</h3>
+  <p class="muted">Remote (UK), January to April 2026</p>
+  <ul>
+    <li>Contributed to small features in an Agile team, coding and testing in Python and JavaScript with guidance from senior developers.</li>
+    <li>Analysed user requirements and their impact on technical design.</li>
+    <li>Performed unit and integration testing, and helped refactor tests and debug issues.</li>
+    <li>Followed secure coding guidelines and applied code review feedback.</li>
+    <li>Wrote technical documentation of code, API behaviour and test results, and communicated status and issues to the team.</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div id="filters" role="group" aria-label="Filter projects by technology"></div>
+  <div id="projectList"></div>
+</section>
+
+<section id="terminal">
+  <h2>Developer terminal</h2>
+  <p>Type <code>help</code>, or press Tab to complete a command.</p>
+  <div class="term"><pre id="out" aria-live="polite"></pre><label>$ <input id="term" autocomplete="off" spellcheck="false" aria-label="Terminal command"></label></div>
+</section>
+
+<section id="contact">
+  <h2>Let’s connect</h2>
+  <p class="muted">I’m a fresher open to opportunities. Choose whichever way suits you.</p>
+  <div class="bento">
+    <div class="tile wide"><span class="icon">✉️</span><h3>Email</h3><p><a href="mailto:syedahmedshan8@gmail.com">syedahmedshan8@gmail.com</a></p><button id="copy">Copy email</button></div>
+    <div class="tile"><span class="icon">📞</span><h3>Phone</h3><p><a href="tel:+918019262003">+91 8019262003</a></p></div>
+    <a class="tile" href="https://www.linkedin.com/in/syed-ahmad-nawaz-31a60a271/" target="_blank" rel="noopener"><span class="icon">💼</span><h3>LinkedIn</h3><p>Connect with me</p></a>
+    <a class="tile" href="https://github.com/Syed-Ahmed-shan" target="_blank" rel="noopener"><span class="icon">💻</span><h3>GitHub</h3><p>See my code</p></a>
+    <div class="tile"><span class="icon">📇</span><h3>Save my contact</h3><button id="vcard">Download contact card</button></div>
+    <div class="tile full"><h3>Send a message</h3>
+      <form id="form">
+        <label>Your name<input name="name" required></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn">Open email draft</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<dialog id="modal"><div id="modalBody"></div><button data-close>Close</button></dialog>
+<dialog id="palette"><input id="cmd" placeholder="Jump to a section" aria-label="Jump to a section"><div id="cmdList"></div></dialog>
+<button id="chatOpen" class="btn">Ask about me</button>
+<aside id="chat" hidden aria-label="Portfolio assistant">
+  <div class="bar"><strong>Syed’s assistant</strong><span><button id="voice" aria-pressed="false">Read aloud</button> <button id="chatClose">Close</button></span></div>
+  <div id="log" aria-live="polite"></div>
+  <div id="suggest"></div>
+  <form id="ask"><input id="q" placeholder="Ask about skills, projects…" aria-label="Your question" autocomplete="off"><button>Send</button></form>
+</aside>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+<script src="assistant.js"></script>
+</body>
+</html>
